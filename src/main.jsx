@@ -4,7 +4,7 @@ import {Provider as ReduxProvider} from 'react-redux';
 import {store} from './store';
 import {Provider} from './context/AppContext.jsx';
 import App from './App.jsx';
-import './styles.css';
+import './index.css';
 
 // Opt in to React Router v7 behaviour now (also removes console warnings)
 const ROUTER_FLAGS = {v7_startTransition: true, v7_relativeSplatPath: true};
