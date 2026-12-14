@@ -18,3 +18,5 @@ createRoot(document.getElementById('root')).render(
     </ReduxProvider>
   </BrowserRouter>,
 );
+
+import './styles.css';
